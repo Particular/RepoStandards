@@ -1,4 +1,5 @@
 excludeOnPrivateRepo:
+  - AGENTS.md
   # Repos without public users don't need this stuff
   - Package-README.md
   - LICENSE.md
@@ -14,6 +15,7 @@ excludeOnPrivateRepo:
   # No GitHub release artifacts to scan
   - .github/workflows/virus-scan.yml
 excludeOnReleaseBranch:
+  - AGENTS.md
   # GitHub only reads this info on the default branch
   - .github/SUPPORT.md
   - .github/ISSUE_TEMPLATE/config.yml
