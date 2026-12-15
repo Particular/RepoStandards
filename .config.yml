@@ -1,5 +1,4 @@
 excludeOnPrivateRepo:
-  - AGENTS.md
   # Repos without public users don't need this stuff
   - Package-README.md
   - LICENSE.md
