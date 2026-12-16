@@ -6,13 +6,16 @@ excludeOnPrivateRepo:
   - SECURITY.md
   - .github/SUPPORT.md
   - .github/ISSUE_TEMPLATE/config.yml
-  
+
   # Code in private repos isn't generally signed
   - src/NServiceBus.snk
   - src/NServiceBusTests.snk
-  
-  # No GitHub release artifacts to scan
-  - .github/workflows/virus-scan.yml
+
+  # Private repos don't usually have releases/deployments
+  - .release/GitReleaseManager.yaml
+  - .release/.templates/default/issue-note.sbn
+  - .release/.templates/default/create/footer.sbn
+
 excludeOnReleaseBranch:
   # GitHub only reads this info on the default branch
   - .github/SUPPORT.md
