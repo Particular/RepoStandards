@@ -17,6 +17,7 @@ excludeOnPrivateRepo:
   - .release/.templates/default/create/footer.sbn
 
 excludeOnReleaseBranch:
+  - AGENTS.md
   # GitHub only reads this info on the default branch
   - .github/SUPPORT.md
   - .github/ISSUE_TEMPLATE/config.yml
